@@ -1,6 +1,6 @@
 package com.devops;
 
-public class App {
+public class Calculator {
 
     public static void main(String[] args) {
 
